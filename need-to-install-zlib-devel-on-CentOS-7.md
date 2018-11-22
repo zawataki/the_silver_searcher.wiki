@@ -1,13 +1,16 @@
-Execute the following commands,
-```bash
-# cat /etc/centos-release
+# OS version
+```
 CentOS Linux release 7.5.1804 (Core)
-# yum -y groupinstall "Development Tools"
-# yum -y install pcre-devel xz-devel
-# ./build.sh
 ```
 
-encounter the following error:
+# Commands to encounter build error
+```bash
+yum -y groupinstall "Development Tools"
+yum -y install pcre-devel xz-devel
+./build.sh
+```
+
+# Error log
 ```
 config.status: executing depfiles commands
   CC       src/log.o
@@ -90,6 +93,7 @@ make: *** [src/zfile.o] Error 1
 make: *** Waiting for unfinished jobs....
 ```
 
+# Countermeasure
 Therefore MUST to install `zlib-devel` like the following:
 ```bash
 yum -y install zlib-devel
