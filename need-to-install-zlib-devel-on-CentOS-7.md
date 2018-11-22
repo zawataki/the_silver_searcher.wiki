@@ -94,7 +94,7 @@ make: *** Waiting for unfinished jobs....
 ```
 
 # Countermeasure
-Therefore MUST to install `zlib-devel` like the following:
+Install `zlib-devel` like the following:
 ```bash
 yum -y install zlib-devel
 ```
